@@ -1,12 +1,13 @@
 # Hi there, I'm Faihaj Alam Topu!
 
-Welcome to my GitHub profile — I’m a full-stack developer passionate about scalable backend systems, computer vision, and clean architecture. Here's a bit about me:
+Welcome to my GitHub profile — I’m a full-stack developer passionate about scalable backend systems, computer vision, and clean architecture. I am recently working on cybersecurity especially on APT detection. Here's a bit about me:
 
 ---
 
 ## About Me
 
-* Currently exploring: **Agentic AI**, **Vector Databases**, and **Scalable Backend Systems**
+* Currently exploring: **programming language and structure**, **cyber security**
+* Recntly explored: **Agentic AI**, **Vector Databases**, and **Scalable Backend Systems**
 * Building real-world projects using **Golang**, **ScyllaDB**, **Kafka**, and **Microservices Architecture**
 * Interested in **AI-driven video tracking**, **live dashboards**, and **travel assistant apps**
 * Ask me about **Golang**, **YOLOv8-12**, **ScyllaDB**, **PostgreSQL**, **Django**, and **MVC in .NET**
@@ -16,8 +17,8 @@ Welcome to my GitHub profile — I’m a full-stack developer passionate about s
 
   * [📧 Gmail](mailto:faihajnow@gmail.com)
   * [📧 Outlook](mailto:faihaj@outlook.com)
-  * [💼 LinkedIn](https://www.linkedin.com/in/faihajtopu)
-  * [🌐 Personal Site](https://faihajalamtopu.github.io/)
+  * [huggingface](https://huggingface.co/equalNull)
+  * [kaggle](https://www.kaggle.com/faihaj)
 
 ---
 
@@ -34,6 +35,7 @@ Welcome to my GitHub profile — I’m a full-stack developer passionate about s
 
 ## Featured Projects
 
+* [**tar-stream-etl**](https://github.com/FaIhAjAlAmToPu/tar-stream-etl)
 * [**Result Publisher**](https://github.com/FaIhAjAlAmToPu/result_publisher):
   Scalable result publishing system built with **Golang**, **Kafka**, **ScyllaDB**, and **PostgreSQL**, split into microservices to ensure high availability and low-latency performance.
 
@@ -54,6 +56,7 @@ Welcome to my GitHub profile — I’m a full-stack developer passionate about s
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=FaIhAjAlAmToPu\&layout=compact\&theme=radical)
 
 ---
+
 
 ## Connect with Me
 
